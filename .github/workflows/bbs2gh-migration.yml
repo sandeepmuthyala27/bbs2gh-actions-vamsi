@@ -277,7 +277,7 @@ jobs:
 
       - name: Upload prechecks output
         if: always()
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: bbs-prechecks-${{ github.run_id }}
           path: |
@@ -499,7 +499,7 @@ jobs:
 
       - name: Upload migration logs
         if: always()
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: migration-logs-${{ github.run_id }}
           path: |
@@ -510,7 +510,7 @@ jobs:
 
       - name: Upload migration output CSV
         if: always()
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: migration-output-csv-${{ github.run_id }}
           path: ${{ runner.temp }}/bbs2gh-run/repo_migration_output-*.csv
@@ -738,7 +738,7 @@ jobs:
 
       - name: Upload validation outputs
         if: always()
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: validation-results-${{ github.run_id }}
           path: |
@@ -844,7 +844,7 @@ jobs:
 
       - name: Upload monitoring report
         if: always()
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: monitoring-report-${{ github.run_id }}
           path: monitoring-report.md
